@@ -1,0 +1,2 @@
+# Mozilontop
+Script trade freeze
